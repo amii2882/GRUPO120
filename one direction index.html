@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Direction - Fanpage</title>
+
+    <!-- Fuente bonita -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f1f4f9;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            animation: fadeIn 2s ease;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.2rem;
+        }
+
+        /* MENU */
+        nav {
+            background: #142850;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #00a8cc;
+        }
+
+        /* CONTENEDOR */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            position: relative;
+            animation: slideIn 1s ease;
+        }
+
+        .section-title::after {
+            content: "";
+            width: 60px;
+            height: 4px;
+            background: #00a8cc;
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+        }
+
+        /* TARJETAS DE MIEMBROS */
+        .members {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .member-card {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: .3s;
+        }
+
+        .member-card:hover {
+            transform: scale(1.05);
+        }
+
+        .member-card img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        /* GALERÍA */
+        .carousel {
+            position: relative;
+            max-width: 900px;
+            margin: 40px auto;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .carousel img {
+            width: 100%;
+            animation: fadeIn 1.5s;
+        }
+
+        /* MÚSICA */
+        .music {
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        audio {
+            width: 80%;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        /* ANIMACIONES */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(-40px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+    </style>
+
+    <!-- SCRIPT DEL CARRUSEL -->
+    <script>
+        let index = 0;
+        function changeImage() {
+            const images = [
+                "URL-FOTO1.jpg",
+                "URL-FOTO2.jpg",
+                "URL-FOTO3.jpg"
+            ];
+            document.getElementById("carousel-img").src = images[index];
+            index = (index + 1) % images.length;
+        }
+        setInterval(changeImage, 3000);
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <h1>ONE DIRECTION</h1>
+        <p>Fanpage con TODO lo que te gusta 💙✨</p>
+    </header>
+
+    <nav>
+        <a href="#historia">Historia</a>
+        <a href="#miembros">Miembros</a>
+        <a href="#galeria">Galería</a>
+        <a href="#musica">Música</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- HISTORIA -->
+        <section id="historia">
+            <h2 class="section-title">Historia</h2>
+            <p>
+                One Direction fue formado en 2010 y rápidamente se convirtió en una de las bandas 
+                más populares del mundo. Con millones de fans y una música llena de energía, dejaron 
+                una huella imborrable en la historia del pop.
+            </p>
+        </section>
+
+        <!-- MIEMBROS -->
+        <section id="miembros">
+            <h2 class="section-title">Miembros</h2>
+
+            <div class="members">
+
+                <div class="member-card">
+                    <img src="URL-DE-HARRY.jpg" alt="Harry Styles">
+                    <h3>Harry Styles</h3>
+                </div>
+
+                <div class="member-card">
+                    <img src="URL-DE-LOUIS.jpg" alt="Louis Tomlinson">
+                    <h3>Louis Tomlinson</h3>
+                </div>
+
+                <div class="member-card">
+                    <img src="URL-DE-LIAM.jpg" alt="Liam Payne">
+                    <h3>Liam Payne</h3>
+                </div>
+
+                <div class="member-card">
+                    <img src="URL-DE-NIALL.jpg" alt="Niall Horan">
+                    <h3>Niall Horan</h3>
+                </div>
+
+                <div class="member-card">
+                    <img src="URL-DE-ZAYN.jpg" alt="Zayn Malik">
+                    <h3>Zayn Malik</h3>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- GALERÍA / CARRUSEL -->
+        <section id="galeria">
+            <h2 class="section-title">Galería</h2>
+            <div class="carousel">
+                <img id="carousel-img" src="URL-FOTO1.jpg" alt="Galería One Direction">
+            </div>
+        </section>
+
+        <!-- MÚSICA -->
+        <section id="musica">
+            <h2 class="section-title">Música</h2>
+            <div class="music">
+                <p>Escucha tu canción favorita mientras navegas 🎵</p>
+                <audio controls autoplay loop>
+                    <source src="URL-DE-LA-CANCION.mp3" type="audio/mp3">
+                    Tu navegador no soporta audio.
+                </audio>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        © 2025 Fanpage de One Direction | Hecha con mucho amor 💙✨
+    </footer>
+
+</body>
+</html>
